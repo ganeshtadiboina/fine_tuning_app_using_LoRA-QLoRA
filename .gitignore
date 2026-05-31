@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+.env
+.env.*
+
+outputs/
+*.pyc
+.DS_Store
+
+# Large raw / cached datasets (regenerate via src/data/download_dataset.py)
+data/raw/
+data/train_dataset/
+data/eval_dataset/
+*.arrow
+*.zip
+
+# Optional: keep small sample JSONs; uncomment to exclude from repo
+# data/processed_dataset.json
+# data/validated_dataset.json
